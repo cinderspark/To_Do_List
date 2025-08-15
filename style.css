@@ -1,6 +1,3 @@
-.container.floating {
-  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
 *,
 *::before,
 *::after {
@@ -32,27 +29,10 @@ body {
   border-radius: 10px;
   backdrop-filter: blur(15px);
   animation: popin 0.5s ease-out;
-  transition: transform 0.3s;
 }
 
 
-.container:hover {
-  animation: floatRadius 20s infinite linear;
-}
 
-@keyframes floatRadius {
-  0% { transform: translate(0px, 0px); }
-  10% { transform: translate(10px, 5px); }
-  20% { transform: translate(-8px, 12px); }
-  30% { transform: translate(12px, -10px); }
-  40% { transform: translate(-10px, -8px); }
-  50% { transform: translate(7px, 13px); }
-  60% { transform: translate(-13px, 7px); }
-  70% { transform: translate(10px, -12px); }
-  80% { transform: translate(-12px, 10px); }
-  90% { transform: translate(5px, -10px); }
-  100% { transform: translate(0px, 0px); }
-}
 
 
 
